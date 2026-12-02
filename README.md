@@ -1,15 +1,15 @@
 # Snowfield
 
-Applied AI workflows, operational knowledge systems, and team enablement built inside accounts you own. Remote, nationwide.
+Searchable company handbooks, after-hours call and web-form answering, and plain-English team training built with practical AI inside accounts you own. Indianapolis, Indiana.
 
 ## What Snowfield Builds
 
-- Custom Operational Assistants: Multi-model workflows across Claude, Gemini, and OpenAI with lean context budgets, source grounding, and explicit refusal rules when documentation is silent.
-- Operational Knowledge Systems: Playbook audits, Knowledge-Centered Service structure, and one clean reference layer for both staff and retrieval tools.
-- Team Enablement: Role-based onboarding and training web apps built in React, JavaScript, HTML/CSS, and Python, followed by live onboarding and clean handover.
+- Searchable Company Handbooks: Policies, pricing rules, and checklists gathered into one place your team can search in plain English, with every answer showing the exact page it came from.
+- After-Hours Answering: Automated call and web-form answering during the hours you approve, sending clean summaries by text and email while your team keeps full control over quotes and bookings.
+- Team Onboarding and Training Guides: Short role-based checklists, written instructions, and live walkthroughs handed over cleanly inside accounts your business owns.
 
 ## Links
 
 - Website: https://snowfieldhq.github.io/
 - LinkedIn: https://www.linkedin.com/company/snowfieldhq/
-- Contact: snowfieldhq@atomicmail.io
+- Contact: jordan.masopust@gmail.com
